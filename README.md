@@ -25,7 +25,7 @@ Run:
 cd $HOME
 ```
 
-Create `sakila-deploy.json` by pasting your template into a **here-string**:
+Create `sakila-deploy.json` by pasting the code below in CloudShell:
 
 ```powershell
 @'
@@ -130,6 +130,8 @@ Optional sanity check:
 ```powershell
 Get-Content .\sakila-deploy.json -First 10
 ```
+Check that the output looks like this:
+<img width="810" height="238" alt="image" src="https://github.com/user-attachments/assets/236f1c88-a096-4827-93a8-87fb8823e361" />
 
 ---
 
